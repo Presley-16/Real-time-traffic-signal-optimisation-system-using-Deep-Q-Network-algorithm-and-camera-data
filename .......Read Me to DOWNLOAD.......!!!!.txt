@@ -1,0 +1,28 @@
+First Click this Google drive Link and download all files of the Project or review code found in the folder Real-time traffic signal optimisation using Deep Q-Network algorithm and camera data:            https://drive.google.com/drive/folders/13fV7BdqKOlavbgaHo0w5oPAfQnX1LIEp?usp=drive_link
+
+
+
+
+
+1) In the "PTV VISSIM Simulation Software" folder, you will find "CodeMeterRuntime64_820" application which you will install first. In the same folder you will find "LicenseManagerServer" application, install it second. Follow on-screen instructions to completely install both applications for server management and application license management. The User Manual is  "PTV VISSIM Simulation Software Installation Manual" located in the same folder. Extract all "API_VISSIM_xxxxx_DLLs" files and import them as specified in he Installation Manual.
+
+2) In the same folder there is the PTV VISSIM software "Setup_VISSIM_x64_Student". Double click to open and complete the installation as specified in the user manual document "PTV VISSIM Simulation Software Installation Manual" located in the same folder.
+After completely installing the PTV VISSIM Simulation Software, register it with the server as instructed in the User Manual.
+
+3) When you have successfully setup the software, extract the folder "2nd Prototype", which contains the simulated traffic environment for this project. Extract it to a directory of choice and open the "2nd Prototype.inpx" file, which will open the simulation.
+
+4) Now that the simulation environment is set, in the folder "Real-Time Traffic Signal Optimisation System" you will find the System demo video and the compressed system code and tools.
+
+5) Extract the archived folder "Traffic_Control" which contains the "venv" python environment.
+
+6) using CommandPrompt, open the directory containing the "venv" python environment using the code; e.g.; "cd C:\Users\pnyam\Desktop\Traffic_Control\". Once the directory is open in cmd the run the command '.\test\Scripts\activate' to activate the virtual environment.
+
+7) Use Visual Studio Code to open the environment. You will find python modules which you will edit the directory paths specifically for you new location for "2nd Prototype.inpx" file.
+
+8) Make sure you edit paths code for "dqn_model.py" for specifying the datasets' paths, which are located in "\Traffic_Control\Datasets".
+
+9) Edit path code for the trained model in the "traffic_control.py" and "traffic_control2.py" modules which are located in "\venv\".
+
+10) Run the "main.py" python module to run the whole system.
+
+11) Find the System Demo Video-Presley Nyama, which demonstrates the system prototype functionality.
