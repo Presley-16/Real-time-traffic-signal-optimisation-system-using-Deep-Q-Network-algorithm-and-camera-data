@@ -1,0 +1,2 @@
+# Real-time-traffic-signal-optimisation-system-using-Deep-Q-Network-algorithm-and-camera-data
+A Deep Q-Network (DQN) reinforcement learning approach for real-time traffic signal control using camera data in a virtual environment. Simulated cameras in PTV VISSIM collect traffic data, processed via Python and TensorFlow to optimise signals, reduce congestion, and improve vehicle throughput at intersections in Zimbabwean cities.
